@@ -1,0 +1,1 @@
+MysqlMadeEasy | GPLv2 License | By Viktor Hundahl Strate
