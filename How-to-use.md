@@ -18,7 +18,7 @@ To execute a query, type.
 ```java
 mysql.query("[QUERY]");
 ```
-- Replace [QUERY] with the query, for some common query examples see the example file [here](https://github.com/viktorstrate/JavaMysqlMadeEasy/blob/master/src/test/java/Example.java])
+- Replace [QUERY] with the query, for some common query examples see the example file [here](https://github.com/viktorstrate/JavaMysqlMadeEasy/blob/master/src/test/java/Example.java)
 
 if you select somthing from the database it will return a ResultSet, to save that information and use it type.
 ```java
