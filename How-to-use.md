@@ -25,7 +25,7 @@ if you select somthing from the database it will return a ResultSet, to save tha
 ResultSet result = mysql.query("[QUERY]");
 ```
 See more about ResultSet's [here](http://docs.oracle.com/javase/6/docs/api/java/sql/ResultSet.html),
-or look at the example file for an example on how to get information [here](https://github.com/viktorstrate/JavaMysqlMadeEasy/blob/master/src/test/java/Example.java]).
+or look at the example file for an example on how to get information [here](https://github.com/viktorstrate/JavaMysqlMadeEasy/blob/master/src/test/java/Example.java).
 
 # Clean up
 When you are done with the mysql database run this to free up memory.
