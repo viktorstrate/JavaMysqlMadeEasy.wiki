@@ -1,5 +1,5 @@
 # How to setup
-#####1 Download the .jar [here](https://github.com/viktorstrate/JavaMysqlMadeEasy/releases)
+#####1 Download the .jar [here](https://github.com/viktorstrate/JavaMysqlMadeEasy/releases/latest)
 #####2 Add the .jar to your buildpath
 
 To add the .jar file to your buildpath in eclipse, put the .jar in a folder, rightclick on your project folder and select **Properties**. Then add the folder as shown on this image
